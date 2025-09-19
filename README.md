@@ -1,3 +1,29 @@
+# 📒 iNotebook - Note Making App (MERN)
+
+**iNotebook** is a secure, cloud-based **note-making application** built using the **MERN stack** (MongoDB, Express, React, Node.js).  
+It provides full CRUD functionality along with **user authentication and authorization** to ensure each user's notes remain private and secure.
+
+---
+
+## 🚀 Features
+- ✏️ Create, read, update, and delete notes
+- 🔐 User authentication and authorization (JWT-based)
+- ☁️ Notes securely stored in MongoDB database
+- 📱 Responsive and user-friendly UI built with React
+- 🔑 Secure password handling with bcrypt
+- ⚡ RESTful API for backend operations
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend**: React.js, CSS
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB (Atlas)
+- **Authentication**: JWT, bcrypt.js
+- **Other**: dotenv for environment variables
+
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
